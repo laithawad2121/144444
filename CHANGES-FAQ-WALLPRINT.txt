@@ -1,0 +1,7 @@
+Main WallPrint – FAQ Wallprint
+
+- FAQ content replaced with the provided Wallprint questions and answers.
+- Added structured lists for surfaces, use cases, motifs and order steps.
+- Added links to the price calculator and contact form.
+- Updated site-config.json, admin defaults and runtime renderer.
+- Preserved the existing accordion layout and responsive design.

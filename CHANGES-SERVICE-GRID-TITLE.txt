@@ -1,0 +1,7 @@
+Service grid and Designerstellung title fix
+
+- All service cards use the same 16:10 media system and compact card height.
+- Desktop uses three equal columns; tablet uses two cards followed by three balanced cards.
+- Mobile uses one clean column to prevent cramped text and isolated half-width cards.
+- Designerstellung remains the final service.
+- The Designerstellung project title is kept on one line so the final g cannot drop by itself.

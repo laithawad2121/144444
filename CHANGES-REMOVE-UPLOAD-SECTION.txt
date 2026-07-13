@@ -1,0 +1,3 @@
+Entfernt: Abschnitt „Starten Sie mit Foto oder Idee / Senden Sie uns Wandfoto oder Design“.
+Bereinigt: zugehörige Upload-Initialisierung und Runtime-Zuordnungen.
+Andere Bereiche und Funktionen bleiben unverändert.

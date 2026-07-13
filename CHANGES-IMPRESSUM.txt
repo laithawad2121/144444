@@ -1,0 +1,7 @@
+Main WallPrint — Impressum page
+
+- Added impressum.html in the existing editorial design.
+- Added Impressum after Kontakt in desktop navigation, mobile navigation and footer.
+- Added legal-page.css and legal-page.js.
+- Kept all supplied legal placeholders unchanged for later completion.
+- No existing page structure, calculator, forms, project pages or live design test were changed.

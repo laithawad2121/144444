@@ -1,0 +1,8 @@
+Main WallPrint – Live-Design-Test mobile compact
+
+- Mobile controls split into Motiv, Position and Details tabs.
+- Preview height reduced on phones while all interactions remain available.
+- Main print controls stay visible below the active tool panel.
+- Removed the long mobile hint overlay and compacted status/footer rows.
+- Parent iframe fallback heights reduced; measured height still updates automatically.
+- Desktop layout and all Live-Design-Test functions remain unchanged.

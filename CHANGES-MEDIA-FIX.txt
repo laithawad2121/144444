@@ -1,0 +1,10 @@
+Main WallPrint – Media Fix
+
+- Das Hero-Video wurde neu als kompatibles H.264/MP4 mit Fast Start exportiert.
+- Das Video lädt jetzt automatisch und besitzt ein sichtbares Poster als Fallback.
+- Verpasste loadeddata/canplay-Ereignisse führen nicht mehr zu einem unsichtbaren Video.
+- Bei blockiertem Autoplay bleibt das Poster sichtbar und der Play-Button funktioniert.
+- Alle vorhandenen Projektbilder werden sichtbar in der Galerie verwendet.
+- Alle vier vorhandenen Team-Bilddateien werden im Team-Bereich verwendet.
+- Die zusätzliche Druckmaschinen-Datei wird ebenfalls in der Galerie angezeigt.
+- Galerie-Bilder laden verzögert, damit die zusätzlichen Medien keinen neuen Lag verursachen.

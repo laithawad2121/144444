@@ -1,0 +1,7 @@
+Main WallPrint — Green pill CTA
+
+- Floating quick-action bar is fully pill-shaped.
+- Blue primary segment changed to Main WallPrint green (#43ff5f).
+- Blue accents on the home and project pages changed to the Main WallPrint green palette.
+- Responsive quick-action bar remains a floating pill instead of an edge-to-edge bar.
+- Existing content and functions preserved.

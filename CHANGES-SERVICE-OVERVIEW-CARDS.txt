@@ -1,0 +1,3 @@
+Replaced the four process-step cards on the home page with five linked service overview cards.
+Kept the detailed image-based services section unchanged.
+Updated the section heading and footer label to match the new content.

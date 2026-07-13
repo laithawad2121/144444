@@ -1,0 +1,10 @@
+Main WallPrint — Desktop type scale and mobile refinement
+
+- Reduced major desktop display headings by about 20% without changing layout structure.
+- Added a mobile-only responsive layer for the home and service pages.
+- Rebuilt mobile navigation sizing, scrolling, backdrop, safe areas and focus handling.
+- Improved hero video positioning, mobile typography, buttons and spacing.
+- Compact responsive accordions, process cards, value cards, service cards and team cards.
+- Improved upload, calculator, forms, FAQ, footer and floating CTA behavior on phones.
+- Added mobile scroll locking and keyboard focus containment for the menu.
+- Preserved desktop layout and all current content/functions.

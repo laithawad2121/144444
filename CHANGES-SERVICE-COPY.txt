@@ -1,0 +1,7 @@
+Service-Texte überarbeitet
+
+- Struktur und Funktionen unverändert gelassen.
+- Texte der fünf Leistungskarten präzisiert.
+- Jede Leistungsseite mit eigenem Einstieg, Fakten, Vorteilen und Ablauf versehen.
+- site-config.json und Admin-Standardwerte synchronisiert.
+- Fallback-Texte in project.html aktualisiert.

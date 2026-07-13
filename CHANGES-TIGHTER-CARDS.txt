@@ -1,0 +1,7 @@
+Main WallPrint – compact card spacing
+
+- Reduced value-card min-height and inner padding.
+- Removed the large top gap before value-card headings.
+- Reduced process-step card height, padding, and heading offset.
+- Added responsive compact spacing for tablet and mobile.
+- No content or functionality changed.

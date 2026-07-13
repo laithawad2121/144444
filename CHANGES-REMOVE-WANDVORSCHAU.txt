@@ -1,0 +1,3 @@
+Wandvorschau wurde vollständig aus der Startseite entfernt.
+Zugehörige Initialisierung, Konfigurationszuordnung und Admin-Einträge wurden bereinigt.
+Der separate Live-Design-Test bleibt unverändert erhalten.

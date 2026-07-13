@@ -1,0 +1,3 @@
+Removed “& Druckdaten” from the visible service title.
+The service is now consistently named “Designerstellung” in cards, menus, project page, footer, configuration and admin data.
+Runtime normalization prevents stale local preview data from restoring the old title.

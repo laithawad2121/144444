@@ -1,0 +1,9 @@
+Live-Design-Test mobile accordion
+
+- Replaced mobile tool tabs with four compact accordion groups.
+- Motiv & Datei, Position, Eigenschaften, and Druckaktionen.
+- Only one group is open at a time on mobile.
+- Desktop and tablet layouts remain unchanged.
+- Preserved all upload, positioning, print, replay, delete, and background-removal functions.
+- Fixed a malformed duplicate CSS selector in the previous compact mobile stylesheet.
+- Updated iframe fallback heights and cache-busting versions.

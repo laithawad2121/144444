@@ -1,0 +1,22 @@
+Main WallPrint — Live-Design-Test Pro
+
+Geändert:
+- live-design-test.html vollständig neu strukturiert, ohne Änderungen an den übrigen Seiten.
+- assets/css/original-live-test.css als isoliertes, responsives Stylesheet neu aufgebaut.
+- assets/js/original-live-test.js mit robuster Datei-, Drag-, Positions- und Drucklogik neu aufgebaut.
+- assets/js/home-editorial.js: sichere iframe-Höhenkommunikation und sinnvolle Fallback-Höhen.
+- assets/css/home-editorial.css: iframe ohne doppelten Scrollbalken und mit responsiven Fallback-Höhen.
+- index.html: iframe-Version aktualisiert und lazy loading ergänzt.
+
+Funktionen:
+- Text- und Bildmodus.
+- Logo-/Bild-Upload per Auswahl oder Drag & Drop.
+- Dateityp- und Größenprüfung bis 12 MB.
+- Optionale Entfernung heller/einfarbiger Hintergründe.
+- Eigenes Wandfoto mit Rücksetzung zum Standardraum.
+- Motiv per Maus, Touch, Pfeiltasten und Richtungspad verschieben.
+- Größe, Deckkraft, Drehung, Textfarbe und Schriftstil.
+- Drucksimulation mit Maschine, Laser, Fortschritt und Status.
+- Start, Wiederholen, Stoppen, Zentrieren, Löschen und vollständiges Zurücksetzen.
+- Automatische iframe-Höhe ohne inneren Scrollbalken.
+- Barrierearme Bedienung, Tastatursteuerung und reduced-motion-Unterstützung.

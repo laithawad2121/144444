@@ -1,0 +1,6 @@
+Hero corrections:
+- Kept proof pills removed.
+- Restored original neon green for title and primary CTA.
+- Applied pill-shaped CTA styling from the reference.
+- Updated hero copy to match the reference image: Main WallPrint, surface list, Leistungen ansehen, Preis berechnen.
+- Preserved all other content and functionality.

@@ -1,0 +1,2 @@
+Removed the floating “Preis berechnen / Anfrage senden” CTA from desktop and mobile.
+Updated index.html and impressum.html.

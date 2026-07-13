@@ -1,0 +1,7 @@
+Designerstellung service update
+
+- Replaced the low-resolution 228×320 image with the existing 2200×1466 high-resolution design image.
+- Moved Designerstellung to the final position in the services grid, menus, footer and content configuration.
+- Normalized all service images to one responsive 16:10 cover system.
+- Changed desktop service layout to two cards in the first row and three cards in the second row, eliminating the empty black area.
+- Kept all service text, links and functionality intact.

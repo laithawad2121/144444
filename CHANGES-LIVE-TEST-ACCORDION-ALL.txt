@@ -1,0 +1,5 @@
+Live-Design-Test: 25-cm safety note + accordion on all viewports
+- Added a visible German notice explaining the required 25 cm safety margin.
+- Enabled the existing accordion controls on desktop and tablet as well as mobile.
+- One tool group is open at a time to keep the control panel compact.
+- Kept all existing upload, positioning, scaling, print animation and safety-boundary logic.

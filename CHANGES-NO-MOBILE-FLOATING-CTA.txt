@@ -1,0 +1,6 @@
+Main WallPrint — mobile floating CTA removal
+
+- Hid the floating “Preis berechnen / Anfrage senden” bar on viewports up to 820px.
+- Kept the desktop floating CTA unchanged.
+- Removed the mobile bottom padding previously reserved for that bar.
+- Applied the same behavior to the home page and Impressum page.

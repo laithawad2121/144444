@@ -1,0 +1,6 @@
+- Restored the homepage hero video presentation to the original Main WallPrint implementation.
+- The exact original MP4 file is used.
+- Video fills the full first screen with autoplay, muted, loop and playsinline.
+- Removed the separate framed-video layout, poster overlay, machine overlay and video-control UI from the hero.
+- Kept the rest of the redesigned site and the original Live-Design-Test unchanged.
+- Paths remain relative and compatible with GitHub Pages.

@@ -1,0 +1,10 @@
+Main WallPrint — Live-Design-Test & typography polish
+
+- Größenregler skaliert Text und Bilder jetzt als vollständigen Block, ohne Zeilenumbruch oder Änderung der Buchstabenproportionen.
+- Frühere dunkle Wandvorschau wiederhergestellt; eigenes Wandfoto bleibt weiterhin verfügbar.
+- Standardposition, Textfarbe und Druckanimation an den dunklen Vorschauraum angepasst.
+- Hauptüberschriften und vertikale Abstände auf der Startseite reduziert.
+- Karten, Prozessschritte, Team, FAQ, Kontakt und Upload-Bereich kompakter abgestimmt.
+- Mobile Typografie und Abstände reduziert, um Überlappungen zu verhindern.
+- Projektseiten ebenfalls mit kompakterer Typografie und sicheren Umbrüchen versehen.
+- Keine Inhalte oder Funktionen entfernt.

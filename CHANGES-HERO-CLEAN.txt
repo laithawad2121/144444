@@ -1,0 +1,6 @@
+Main WallPrint — Hero cleanup
+- Removed legacy proof/badge pills from the hero.
+- Hero title changed to white to match the supplied reference.
+- Primary hero and floating calculator buttons changed to blue (#3156ff).
+- Existing rectangular button shape retained.
+- All other sections, content and functionality remain unchanged.
